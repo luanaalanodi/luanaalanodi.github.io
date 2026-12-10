@@ -162,3 +162,5 @@ footer a{text-decoration:none;border-bottom:1px solid var(--linha)}
  .stamp div{flex:1 1 45%}
  .vhint{display:none}
 }
+.gallery{align-items:start}
+#more .shot.wide{grid-column:auto}
